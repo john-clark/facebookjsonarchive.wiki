@@ -1,3 +1,5 @@
+One of the reasons why I considered importing data into Wordpress is the wealth of documentation.
+
 [https://codex.wordpress.org/Database_Description](https://codex.wordpress.org/Database_Description)
 
 [https://www.smashingmagazine.com/2011/09/interacting-with-the-wordpress-database/](https://www.smashingmagazine.com/2011/09/interacting-with-the-wordpress-database/)
