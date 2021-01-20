@@ -1,7 +1,6 @@
 This wiki is used to document the project findings and information.
 
-I have many projects going on. This being one of the least important. This wiki will help me remember what I have learned with this one.
-
+I have many projects going on. This being one of the least important. This wiki will help me remember what I have learned.
 
 # Index
 
